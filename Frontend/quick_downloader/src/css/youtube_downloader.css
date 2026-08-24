@@ -1,0 +1,59 @@
+.youtube-container {
+  background: linear-gradient(to right, #f4f5f1, #d404f4);
+  padding: 20px;
+  font-family: sans-serif;
+
+}
+
+.header {
+  text-align: center;
+  
+
+}
+
+.youtube-info {
+  display: flex;
+  justify-content: space-between;
+  padding:10px;
+  font-weight: bold;
+  background-color: #4caf50;
+  height:50px;
+  
+}
+
+.youtube-content {
+  display: flex;
+  justify-content:center;
+  align-items: center;
+  flex-wrap: wrap;
+  margin-top: 30px;
+}
+
+
+
+.youtube-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  width: 300px;
+  margin-left:600px;
+ 
+}
+
+
+.youtube-container textarea {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+}
+
+.youtubebutton {
+  padding: 10px;
+  background-color: #eb183b;
+  color: white;
+  
+  
+  border-radius: 8px;
+  
+}
